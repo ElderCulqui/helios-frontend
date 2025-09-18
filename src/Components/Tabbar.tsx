@@ -5,7 +5,7 @@ import type { TabsProps } from 'antd';
 export default function Tabbar() {
   const { Title } = Typography;
 
-  const onChange = (key: string) => {
+  const onChange = () => {
     //
   };
 

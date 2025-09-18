@@ -37,7 +37,7 @@ export default function Title() {
         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 16 }}>
             <Segmented
                 options={['Listado', { label: 'Árbol', value: 'Árbol', disabled: true },]}
-                onChange={(value) => {
+                onChange={() => {
                     // 
                 }}
                 size='large'

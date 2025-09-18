@@ -1,18 +1,13 @@
-import { Layout, Menu, theme, ConfigProvider } from 'antd';
+import { Layout, theme, ConfigProvider } from 'antd';
 import Index from './Pages/Index';
 import Navbar from './Components/Navbar';
 import Tabbar from './Components/Tabbar';
 
-const { Header, Content } = Layout;
-
-const items = Array.from({ length: 3 }).map((_, index) => ({
-  key: index + 1,
-  label: `nav ${index + 1}`,
-}));
+const { Content } = Layout;
 
 function App() {
   const {
-    token: { colorBgContainer, borderRadiusLG },
+    token: { borderRadiusLG },
   } = theme.useToken();
 
   return (

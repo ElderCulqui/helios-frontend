@@ -2,7 +2,6 @@
 import type { GetProp, TableProps } from 'antd';
 import type { SorterResult } from 'antd/es/table/interface';
 
-type ColumnsType<T extends object = object> = TableProps<T>['columns'];
 type TablePaginationConfig = Exclude<GetProp<TableProps, 'pagination'>, boolean>;
 
 export interface DataType {

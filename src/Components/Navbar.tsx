@@ -1,5 +1,5 @@
 import { Layout, Button, theme, Space, Badge, Avatar } from 'antd';
-import { DownOutlined, SearchOutlined, XOutlined, MessageOutlined, BellOutlined, QuestionCircleOutlined } from '@ant-design/icons';
+import { DownOutlined, XOutlined, MessageOutlined, BellOutlined, QuestionCircleOutlined } from '@ant-design/icons';
 import type { ReactNode } from 'react';
 
 const { Header } = Layout;
